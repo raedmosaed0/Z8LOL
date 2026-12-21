@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Z8lol | Content Creator</title>
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="favicon.png">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -112,7 +112,7 @@
   .hero { min-height: 100vh; min-height: 100svh; padding: 0; border-top: none; display: flex; align-items: flex-start; overflow: hidden; }
   .hero-bg {
     position: absolute; inset: 0; z-index: 0;
-    background: #cfcfcb url("Background.png") center bottom / cover no-repeat;
+    background: #cfcfcb url("assets/Background.png") center bottom / cover no-repeat;
     filter: brightness(var(--hero-dim)) contrast(1.02);
     transition: filter .3s ease;
   }
@@ -168,7 +168,7 @@
   @keyframes scroll { to { transform: translateX(-50%); } }
 
   /* About */
-  #live { background: url("Background2.png") center / cover no-repeat; isolation: isolate; }
+  #live { background: url("assets/Background2.png") center / cover no-repeat; isolation: isolate; }
   #live::before { -webkit-mask-image: linear-gradient(180deg, #000, transparent 160px, transparent calc(100% - 160px), #000); mask-image: linear-gradient(180deg, #000, transparent 160px, transparent calc(100% - 160px), #000); }
   #live::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, var(--bg) 0, transparent 220px, transparent calc(100% - 220px), var(--bg) 100%); }
   section#live, #live + section { border-top: 0; }
@@ -312,7 +312,7 @@
   .plat.main .ghost-k { width: 180px; height: 180px; right: -22px; top: -14px; transform: none; transition: none; }
   .plat.main:hover .ghost-k { transform: none; }
   @media (max-width: 720px) { .plat-grid { grid-template-columns: 1fr; max-width: 340px; margin-inline: auto; } }
-  #links { background: url("Background3.png") center / cover no-repeat; isolation: isolate; }
+  #links { background: url("assets/Background3.png") center / cover no-repeat; isolation: isolate; }
   #links::before { -webkit-mask-image: linear-gradient(180deg, #000, transparent 160px, transparent calc(100% - 160px), #000); mask-image: linear-gradient(180deg, #000, transparent 160px, transparent calc(100% - 160px), #000); }
   #links::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(180deg, var(--bg) 0, transparent 220px, transparent calc(100% - 220px), var(--bg) 100%); }
   .plat.main .txt, .plat.main .go { position: relative; z-index: 1; }
@@ -415,7 +415,7 @@
 
 <header id="header" class="scrolled">
   <nav>
-    <a href="#home" class="logo" id="navLogo" aria-label="Z8lol"><img src="Z8lol%20Logo.png" alt="Z8lol"></a>
+    <a href="#home" class="logo" id="navLogo" aria-label="Z8lol"><img src="assets/Z8lol%20Logo.png" alt="Z8lol"></a>
     <div class="nav-right">
       <div class="links" id="navLinks">
         <a href="#about">About</a>
@@ -433,8 +433,8 @@
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="container">
       <h1 class="sr-only">Z8lol</h1>
-      <img class="hero-logo rise d3" src="Z8lol%20Logo.png" alt="Z8lol">
-      <img class="hero-char rise d4" src="Z8lol.png" alt="Z8lol character" draggable="false">
+      <img class="hero-logo rise d3" src="assets/Z8lol%20Logo.png" alt="Z8lol">
+      <img class="hero-char rise d4" src="assets/Z8lol.png" alt="Z8lol character" draggable="false">
     </div>
   </section>
 
@@ -454,7 +454,7 @@
           <p>For me, streaming is more than just gaming. It's about building a community, having fun with chat, and creating moments worth remembering.</p>
         </div>
         <figure class="about-fig">
-          <img class="about-mask" src="Mask.png" alt="Z8lol mask" draggable="false">
+          <img class="about-mask" src="assets/Mask.png" alt="Z8lol mask" draggable="false">
         </figure>
       </div>
     </div>
@@ -521,7 +521,7 @@
   <div class="container foot">
     <span class="copy">© <span id="year"></span> <span id="footName">Z8lol</span>. All rights reserved.</span>
     <span class="dev">Developed by <a href="https://instagram.com/raed_mosaed" target="_blank" rel="noopener">Raed Mosaed</a></span>
-    <a class="top" href="#home" aria-label="Back to top"><span class="top-label">BACK TO TOP</span><img src="Back%20to%20top.png" alt="" draggable="false"></a>
+    <a class="top" href="#home" aria-label="Back to top"><span class="top-label">BACK TO TOP</span><img src="assets/Back%20to%20top.png" alt="" draggable="false"></a>
   </div>
 </footer>
 
