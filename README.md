@@ -1,52 +1,34 @@
-# Z8LOL
-
 <p align="center">
-  <img src="Z8lol%20Logo.png" width="320" alt="assets/Z8LOL Logo">
+  <img src="assets/Z8lol%20Logo.png" width="500" alt="Z8LOL Logo">
 </p>
 
-<h1 align="center">Z8LOL — Official Website</h1>
+<h1 align="center">Z8LOL — Official Portfolio Website</h1>
 
-<p align="center">
-  <strong>Every stream, a new adventure.</strong>
-</p>
-
-<p align="center">
-  A personal gaming and streaming website built for Z8LOL.
-  Showcasing his streaming identity, gaming content, and online presence.
-</p>
-
-<p align="center">
-  <a href="https://z8lol.podu.dev">
-    <img src="https://img.shields.io/badge/VISIT%20WEBSITE-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visit Website">
-  </a>
-</p>
-
----
 
 ## About
 
 Z8LOL is a gaming content creator and Kick streamer, mainly known for GTA Roleplay.
 
-The website brings his streaming identity and online presence together in one place, creating a unique experience for visitors and viewers.
+This website brings together his streaming identity, gaming content, and online presence in one place, offering visitors a closer look at his world.
 
 ## Features
 
-- Custom Z8LOL branding and visual identity.
-- Live and offline streaming status.
-- Dedicated About Me section.
-- Social media integration.
-- Direct access to live streams.
-- Smooth scrolling and interactive animations.
-- Responsive layout for all screen sizes.
-- Modern gaming-inspired design.
+- **Personal Branding** — A custom visual identity built around Z8LOL.
+- **Streaming Status** — Live and offline status display.
+- **About Me** — An introduction to Z8LOL and his content.
+- **Social Media** — Quick access to his online platforms.
+- **Live Streaming** — Direct access to live streams.
+- **Smooth Animations** — Interactive elements and smooth scrolling.
+- **Responsive Design** — Optimized for desktop, tablet, and mobile.
+- **Modern UI** — A gaming-inspired visual experience.
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-</p>
+| Technology | Purpose |
+|:---:|:---|
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Website Structure |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Styling & Animations |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Interactivity |
 
 ## Preview
 
@@ -54,12 +36,17 @@ The website brings his streaming identity and online presence together in one pl
   <img src="assets/preview.png" width="100%" alt="Z8LOL Website Preview">
 </p>
 
----
+## Credits
 
-<p align="center">
-  <strong>Z8LOL</strong>
-  <br>
-  Every stream, a new adventure.
-  <br><br>
-  <sub>Developed with passion.</sub>
-</p>
+**Designed & Developed by** **[Raed Mosaed](https://raed-mosaed.vercel.app/)**
+
+This website was designed and developed specifically for Z8LOL.
+
+## License 
+
+**Copyright © 2026 Raed Mosaed. All Rights Reserved.**
+
+No permission is granted to copy, modify, reproduce, redistribute, publish, or reuse any part of this project's source code, design, or original assets without prior explicit written permission from the respective rights holder.
+
+> [!WARNING]
+> Unauthorized copying, distribution, modification, or commercial use is strictly prohibited.
